@@ -16,6 +16,10 @@ A desktop chess application and coaching system built in Python, grounded in Cla
   - **Two Playable Modes:** Switch between **Coach Mode** (automatic move reviews, plain-English feedback, and highlighted next-move suggestions) and **Standard Match** (play independently with on-demand hints and move undo).
   - **Visual Board Overlays:** Highlights the previous move, legal destination dots, capture rings, and recommended hint origin/target squares, paired with a live advantage meter and position breakdown bar.
 
+## Outputs
+
+![Shannon Chess Desktop Interface](Chess_gui.png)
+
 ## Project Structure
 
 ```text
@@ -25,5 +29,6 @@ chess/
 │   ├── tutor.py          # Jargon-free move translator, move grader, and tactical feedback generator
 │   ├── gui.py            # Tkinter desktop GUI with advantage meter, board highlights, and coaching feed
 │   └── main.py           # Application entry point
+├── Chess_gui.png         # Screenshot of the interactive chess board and AI coach feed
 ├── requirements.txt      # chess (python-chess)
 └── README.md
